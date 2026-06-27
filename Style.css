@@ -1,0 +1,261 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0b1120;
+    color:white;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111827;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+.logo h1{
+    color:#ff9933;
+    font-size:34px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff9933;
+}
+
+#themeBtn{
+    background:#ff9933;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url("../image/india-gate.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+padding:0 8%;
+
+}
+
+.hero h1{
+
+font-size:64px;
+max-width:700px;
+
+}
+
+.hero p{
+
+font-size:22px;
+margin:20px 0;
+color:#ddd;
+
+}
+
+.hero button{
+
+padding:16px 35px;
+font-size:18px;
+background:#ff9933;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.hero button:hover{
+
+background:#ff7700;
+transform:scale(1.05);
+
+}
+
+/* CLOCK */
+
+.info-bar{
+
+display:flex;
+justify-content:space-around;
+padding:20px;
+background:#111827;
+flex-wrap:wrap;
+
+}
+
+.clock-box,
+.quote-box{
+
+font-size:18px;
+color:#ff9933;
+margin:10px;
+
+}
+
+/* SERVICES */
+
+.services{
+
+padding:80px 8%;
+text-align:center;
+
+}
+
+.services h2{
+
+font-size:40px;
+margin-bottom:40px;
+color:#ff9933;
+
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+.card{
+
+background:#161b22;
+padding:30px;
+border-radius:15px;
+transition:.3s;
+border:1px solid #222;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+border-color:#ff9933;
+
+}
+
+.card h3{
+
+color:#ff9933;
+margin-bottom:15px;
+
+}
+
+.card p{
+
+color:#ddd;
+line-height:1.6;
+
+}
+
+/* FOOTER */
+
+footer{
+
+padding:25px;
+text-align:center;
+background:#111827;
+margin-top:50px;
+
+}
+
+/* LIGHT MODE */
+
+.light{
+
+background:white;
+color:black;
+
+}
+
+.light header{
+
+background:#f3f3f3;
+
+}
+
+.light .card{
+
+background:white;
+color:black;
+
+}
+
+.light nav a{
+
+color:black;
+
+}
+
+.light .hero p{
+
+color:#444;
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+gap:15px;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+nav{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+
+}
+
+}
